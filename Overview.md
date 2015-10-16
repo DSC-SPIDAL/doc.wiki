@@ -7,8 +7,8 @@ As part of our research into Big Data and its potential benchmarks, we have gone
 Research paper http://bigdatawg.nist.gov/V1_output_docs.php
 Research paper http://grids.ucs.indiana.edu/ptliupages/publications/NISTUseCase.pdf
 
+![](http://spidal.org/spidal/template26.png)
 
-http://spidal.org/spidal/template26.png
 
 GENERAL ANALYSIS OF FEATURES OF BIG DATA APPLICATIONS
 
@@ -16,8 +16,7 @@ Through persistent research in this area we have identified around 50 salient fe
 
 Research paper here http://dsc.soic.indiana.edu/publications/OgrePaperv9.pdf
 
-
-http://spidal.org/spidal/ogre6.png
+![](http://spidal.org/spidal/ogre6.png)
 
 GENERAL BIG DATA APPLICATION ACTIVITY FURTHER/ONGOING WORK:
 
@@ -25,4 +24,3 @@ a. Understand Public comments on NIST Collection
 b. Accumulate further examples (part of NIST Public Working Group)
 c. Improve 26-feature Template
 d. Refine facets
-
