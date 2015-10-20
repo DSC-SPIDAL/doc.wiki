@@ -81,7 +81,7 @@ labelled as [11].  Ground Truth is human generated analysis.
 - Research paper [here](http://proceedings.spiedigitallibrary .org/proceeding.aspx?art icleid=1758665).
 
 
-![Glacier Readings](spidal/glaciers.png)
+![Glacier Readings](http://spidal.org/spidal/glaciers.png)
 
 
 
