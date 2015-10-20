@@ -10,11 +10,11 @@ The image below gives a comparison of typical cloud and supercomputer software l
 
 ![](http://spidal.org/midas/integrate.png)
 
-Research paper http://hpc-abds.org/kaleidoscope/
-Research paper http://grids.ucs.indiana.edu/ptliupages/publications/nist-hpc-abds.pdf
-Research paper http://arxiv.org/abs/1403.1528
-Research paper http://www.exascale.org/bdec/sites/www.exascale.org.bdec/files/whitepapers/fox.pdf
-Research paper http://dsc.soic.indiana.edu/publications/HPC-ABDSDescribedv2.pdf
+* Research paper http://hpc-abds.org/kaleidoscope/
+* Research paper http://grids.ucs.indiana.edu/ptliupages/publications/nist-hpc-abds.pdf
+* Research paper http://arxiv.org/abs/1403.1528
+* Research paper http://www.exascale.org/bdec/sites/www.exascale.org.bdec/files/whitepapers/fox.pdf
+* Research paper http://dsc.soic.indiana.edu/publications/HPC-ABDSDescribedv2.pdf
 
 
 # HPC-ABDS FURTHER/ONGOING WORK:
