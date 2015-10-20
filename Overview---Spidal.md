@@ -25,7 +25,7 @@ b. Accumulate further examples (part of NIST Public Working Group)
 c. Improve 26-feature Template
 d. Refine facets
 
-Spidal Kernels
+# Spidal Kernels
 
 This work refines and exemplifies the Ogre facets, which include core
 machine learning and other kernels, as well as those related to data
@@ -47,7 +47,7 @@ algorithms General Machine Learning (GML) 1 and 2.
 ![4Views](spidal/x-y-ogre.png)
 
 
-Big Data Benchmarking
+##Big Data Benchmarking
 
 Below is a list of the members of SPIDAL library and the Ogre facets
 that they support. There are no SPIDAL library members directly
@@ -58,15 +58,11 @@ and so that view is omitted.
 ![Ogre Facet Benchmark List](spidal/algorithm.png)
 
 
-SPIDAL Kernels Big Data Benchmarking Further/Ongoing work:
+## SPIDAL Kernels Big Data Benchmarking Further/Ongoing work:
 
-Package existing Kernels
-
-Examine Intel DaaL/Mahout/MLlib
-
-Document SPIDAL use of Github
-
-Implement missing algorithms
-
-Consider implications of GPUs and Xeon Phi “Knights landing”
+* Package existing Kernels
+* Examine Intel DaaL/Mahout/MLlib
+* Document SPIDAL use of Github
+* Implement missing algorithms
+* Consider implications of GPUs and Xeon Phi “Knights landing”
 
