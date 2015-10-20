@@ -1,6 +1,6 @@
 to be completed  see
 
-* <img src="http://spidal.org/Images/fox.jpg" alt="Drawing" style="width: 100px;"/>
+* <img src="http://spidal.org/Images/fox.jpg" style="width: 100px;"/>
 ![](http://spidal.org/Images/fox.jpg)
 Geoffrey Fox received a Ph.D. in Theoretical Physics from Cambridge University and is now professor of Informatics and Computing, and Physics at Indiana University as well as director of the Digital Science Center and Associate Dean for Research and Graduate Studies at the School of Informatics and Computing. He currently works in applying computer science to Bioinformatics, Defense, Earthquake and Ice-sheet Science, Particle Physics and Chemical Informatics and is principal investigator of FutureGrid - a new facility to enable development of new approaches to computing. He is involved in several projects to enhance the capabilities of Minority Serving Institutions.
 
