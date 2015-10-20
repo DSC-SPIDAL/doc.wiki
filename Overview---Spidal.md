@@ -44,7 +44,7 @@ algorithms General Machine Learning (GML) 1 and 2.
     [here](http://grids.ucs.indiana.edu/ptliupages/publications/OgreFacetsv9.pdf).
 
 
-![4Views](spidal/x-y-ogre.png)
+![4Views](http://spidal.org/spidal/x-y-ogre.png)
 
 
 ##Big Data Benchmarking
@@ -55,7 +55,7 @@ addressing Data Source & Style View (except spatial analytics and GIS)
 and so that view is omitted.
 
 
-![Ogre Facet Benchmark List](spidal/algorithm.png)
+![Ogre Facet Benchmark List](http://spidal.org/spidal/algorithm.png)
 
 
 ## SPIDAL Kernels Big Data Benchmarking Further/Ongoing work:
